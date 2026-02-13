@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine ♥</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            background: #fff0f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #ff3366;
+        }
+        .heart {
+            font-size: 100px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        h1 {
+            font-size: 2rem;
+            margin-top: 20px;
+        }
+        button {
+            margin-top: 30px;
+            padding: 12px 24px;
+            font-size: 1rem;
+            background: #ff6699;
+            border: none;
+            border-radius: 30px;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ff4d80;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <div class="heart">❤️</div>
+        <h1>Happy Valentine’s Day! 💘</h1>
+        <button onclick="showMessage()">Click Me!</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML = "You made my day special! 💝";
+        }
+    </script>
+
+</body>
+</html>
